@@ -1,5 +1,6 @@
 import { ImageResponse } from "next/og";
 
+export const runtime = "edge";
 export const alt = "ChinaBox - доставка товаров из Китая в Россию";
 export const size = {
   width: 1200,
